@@ -16,6 +16,7 @@ Link·Lune 앱의 서버·저장소와는 따로 관리합니다(회사 사이�
 | `snapmark/privacy.html` | snapmark 앱의 개인정보 처리방침. 서버가 없는 앱이라 이 사이트에 둡니다. Play Console의 개인정보처리방침 URL로 이 주소(`https://pixelstudiohq.com/snapmark/privacy.html`)를 씁니다 |
 | `snapmark/privacy-20261106.html` | snapmark 개인정보 처리방침의 이전 판(2026-11-06 시행, 광고를 넣기 전). 검색에 안 잡히게 `noindex`를 달았고, 지금 방침의 머리말과 13번에서 링크합니다 |
 | `snapmark/terms.html` | snapmark 앱의 서비스 이용약관. Play Console의 판매자 상태 화면에 서비스 약관 URL(`https://pixelstudiohq.com/snapmark/terms.html`)로 씁니다 |
+| `healthfit/privacy.html` | 헬스핏(갤럭시 워치 근력운동·컨디션 앱)의 개인정보 처리방침. 서버가 없는 앱이라 이 사이트에 둡니다. Play Console의 개인정보처리방침 URL과 앱 설정 화면이 이 주소(`https://pixelstudiohq.com/healthfit/privacy.html`)를 씁니다. 6번의 '삼성 헬스 센서 고지'는 앱의 `LegalNotices.SAMSUNG_SENSOR_NOTICE`와 같은 글이어야 합니다 |
 | `assets/legal.css` | 약관·정책 문서 페이지의 스타일 |
 | `404.html` | 없는 주소로 들어왔을 때 |
 
@@ -35,7 +36,7 @@ Link·Lune 앱의 서버·저장소와는 따로 관리합니다(회사 사이�
   바깥 글꼴·스크립트·그림을 넣으면 표시되지 않습니다. 태그에 `style="…"`을 직접 쓰는 것도 막혀 있으니 클래스를 씁니다.
 - 약관·정책 링크는 각 서비스 서버를 가리킵니다. Link는 `https://api.link.pixelstudiohq.com/api/policies/…`,
   Lune은 `https://api.lune.pixelstudiohq.com/legal/…`입니다.
-- 서버가 없는 앱(snapmark)의 정책은 이 사이트의 `<앱>/` 폴더에 둡니다. 앱 동작(권한, 광고, 백업)이 바뀌면
+- 서버가 없는 앱(snapmark, 헬스핏)의 정책은 이 사이트의 `<앱>/` 폴더에 둡니다. 앱 동작(권한, 광고, 백업)이 바뀌면
   방침도 함께 고치고 시행일을 바꿉니다. 바꾸기 전 판은 `snapmark/privacy-<시행일>.html`로 남기고 13번에 이력을 적습니다.
   snapmark의 AdMob 광고와 광고 없애기 구독은 2026-11-28에 넣었습니다(1~4·6~10번). 광고 형식, 광고 SDK, 결제 방식이 바뀌면 그 항목들을 함께 고칩니다.
 
